@@ -1,142 +1,103 @@
-
 # 👋 Hey Everyone, I'm Shrishant
 
 <div align="center">
 
-# 💻 Welcome to My GitHub Universe!
+## 💻 Welcome to My GitHub Universe!
 
-### 🚀 Computer Engineering Student | Backend Developer | AI/ML Enthusiast
+### 🎓 Computer Engineering Student | Backend Developer | AI/ML Enthusiast
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🧑‍💻 About Me
 
 - 🎓 Computer Engineering student
-- 🐍 Building backend applications with **Python & Django**
-- 🤖 Exploring **Artificial Intelligence & Machine Learning**
-- 🌐 Interested in **Backend Development & APIs**
-- 🧠 Currently improving my **Data Structures & Algorithms**
-- 🔗 Exploring **Blockchain & Web3**
-- 🚀 Always learning and building new projects
-- 🤝 Open to collaboration and interesting projects
+- ⚙️ Interested in Backend Development
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 🧠 Practicing Data Structures & Algorithms
+- 🚀 Always learning and improving
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
 <p align="left">
-
 <img src="https://skillicons.dev/icons?i=python,cpp,c,java,javascript" />
-
 </p>
 
-### 🌐 Backend & Web Development
+### 🌐 Backend Development
 
 <p align="left">
-
 <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,html,css" />
-
 </p>
 
-### 🤖 AI / ML
+### 🤖 AI & Machine Learning
 
 <p align="left">
-
 <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
-
 </p>
 
-### 🗄️ Databases & Cloud
+### 🧠 Data Structures & Algorithms
 
 <p align="left">
+<img src="https://skillicons.dev/icons?i=cpp" />
+</p>
 
+### 🗄️ Databases
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
-
 </p>
 
 ### 🔧 Tools
 
 <p align="left">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
-
-### 🎙️ NeuraVoice
-AI-powered PC voice assistant designed to automate common computer tasks.
-
-**Tech:** Python, AI, Speech Recognition
-
----
-
-### 🖱️ Virtual Mouse
-A computer-vision based virtual mouse that allows users to control the cursor using hand gestures.
-
-**Tech:** Python, OpenCV, MediaPipe, PyAutoGUI
-
----
-
-### ✍️ Handwritten Character Recognition
-Machine learning model for recognizing handwritten characters.
-
-**Tech:** Python, TensorFlow, Keras
-
----
-
-### 🎓 CampusAssist
-Student assistance application with an AI-powered backend.
-
-**Tech:** Flutter, FastAPI, Gemini API, Hive
-
----
-
-# 📊 GitHub Statistics
+# 💡 LeetCode Journey
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shrishantjadhav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
+<a href="https://leetcode.com/u/shrishant02/">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shrishantjadhav&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+<img src="./leetcode-profile.png" alt="Shrishant's LeetCode Profile" width="100%"/>
+
+</a>
+
+<br>
+
+<a href="https://leetcode.com/u/shrishant02/">
+
+<img src="https://img.shields.io/badge/LeetCode-shrishant02-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
+</a>
 
 </div>
 
 ---
 
-# 🔥 GitHub Streak
+# 📈 Coding & Learning Journey
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=shrishantjadhav&theme=tokyonight&hide_border=true" />
+### 💻 Code → Learn → Build → Improve
 
 </div>
 
----
+I'm continuously working on strengthening my skills and becoming a better software engineer through:
 
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shrishantjadhav&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shrishantjadhav&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
-
-</div>
+- 🧠 Consistent DSA practice
+- ⚙️ Backend development
+- 🤖 AI & Machine Learning
+- 🌐 Computer Science fundamentals
+- 🔗 Exploring new technologies
+- 📚 Continuous learning
 
 ---
 
@@ -148,12 +109,12 @@ Student assistance application with an AI-powered backend.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://leetcode.com/u/shrishant02/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
-<a href="mailto:your-email@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </p>
@@ -162,8 +123,8 @@ Student assistance application with an AI-powered backend.
 
 <div align="center">
 
-### 💡 "Keep learning. Keep building. Keep improving."
+### 🚀 Keep Learning. Keep Coding. Keep Building.
 
-⭐ If you find my projects interesting, consider giving them a star!
+⭐ Thanks for visiting my profile!
 
 </div>
