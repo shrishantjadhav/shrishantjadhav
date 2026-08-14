@@ -64,18 +64,11 @@
 
 <div align="center">
 
-<a href="https://leetcode.com/u/shrishant02/">
-
-<img src="./leetcode-profile.png" alt="Shrishant's LeetCode Profile" width="100%"/>
-
-</a>
-
 <br>
 
 <a href="https://leetcode.com/u/shrishant02/">
 
-<img src="https://img.shields.io/badge/LeetCode-shrishant02-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
+![LeetCode Stats](https://leetcard.jacoblin.cool/shrishant02?theme=dark&font=Karma&ext=heatmap)
 </a>
 
 </div>
